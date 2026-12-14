@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahiti Penmetsa</title>
+<meta name="claude:search" content="A personal portfolio website and online CV for a computer science undergraduate working in computational biology, machine learning and health AI. It covers research, software projects with code links, employment, teaching, leadership and service, education, skills and honors. Editorial layout in muted sage, greige and deep forest green with a circular portrait, one wide photograph of willow trees over a pond, italic serif headings. Also known as a personal homepage, academic portfolio or résumé site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e6e4d9,#141a12);--paper:light-dark(#efeee6,#1b2318);--ink:light-dark(#1f2b1b,#e6e4d9);--soft:light-dark(#5a6350,#a9ae9c);--moss:light-dark(#3d4f30,#b3c49b);--maple:light-dark(#7d2f26,#e0957f);--rule:light-dark(#cbc9bb,#2d3727);--forest:#1f2b1b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h2{font:italic 500 clamp(36px,4.6vw,54px)/1.05 "Cormorant Garamond",Georgia,serif;margin:0}
+a{color:var(--moss);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--maple);outline-offset:3px}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.lbl{font-size:14px;color:var(--soft);font-weight:500}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:8px max(5vw,16px)}
+nav b{font:500 15px Archivo,sans-serif;flex:none}
+nav .scroll{display:flex;gap:2px;margin-left:auto;align-items:center}
+nav .scroll a{color:var(--ink);text-decoration:none;font-size:14.5px;padding:12px 10px}
+nav .scroll a:hover{color:var(--moss)}
+nav .scroll a.cta{background:var(--forest);color:#e6e4d9;border-radius:4px;padding:9px 14px;margin-left:8px}
+@media(max-width:900px){nav{position:static}}
+</style>
+<nav><div class="wrap"><b>S / P</b><div class="scroll">
+<a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a class="cta" href="#contact">Get in touch</a>
+</div></div></nav>
+
+<style>
+.hero{padding-bottom:0}
+.nm{display:flex;align-items:center;gap:clamp(14px,2.5vw,32px);margin:0 0 clamp(20px,3vw,36px)}
+.av{flex:none;width:clamp(72px,11vw,150px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--paper);box-shadow:0 0 0 1px var(--rule)}
+.hero h1{font:600 clamp(40px,9vw,132px)/.92 Archivo,sans-serif;letter-spacing:-.02em;margin:0;text-transform:uppercase}
+.hero .ph{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:2.2/1;background:#3d4f30}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .ph p{position:absolute;left:clamp(16px,3vw,36px);bottom:clamp(14px,3vw,32px);margin:0;color:#efeee6;font-weight:500;font-size:clamp(14px,1.4vw,17px);max-width:38ch;text-shadow:0 1px 12px rgba(20,30,15,.6)}
+.st{padding-block:clamp(24px,4vw,48px) 0}
+.st p{margin:0}
+.st .sm{font:500 clamp(18px,1.9vw,23px)/1.4 Archivo,sans-serif;max-width:52ch}
+@media(max-width:760px){.hero .ph{aspect-ratio:4/3}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+<div class="nm"><img class="av" src="avatar.jpg" alt="Portrait of Sahiti Penmetsa"><h1>Sahiti Penmetsa</h1></div>
+<div class="ph"><img src="pond.jpg" alt="Willow branches hanging over a park pond in summer"><p>Computer science at UMass Amherst · computational biology and health AI</p></div>
+<div class="st">
+<p class="sm">B.S. Computer Science, Manning CICS, class of 2029. Undergraduate researcher in the AHHA Lab. Looking for Summer 2027 internships.</p>
+</div>
+</div></header>
+
+<style>
+#about{position:relative}
+.ab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);align-items:start}
+.ab .tx{grid-column:1/10}
+.ab .tx p{max-width:60ch;margin:18px 0 0}
+@media(max-width:820px){.ab .tx{grid-column:1/-1}}
+</style>
+<section class="band" id="about"><div class="wrap ab">
+<div class="tx">
+<h2>Hello, I'm Sahiti</h2>
+<p>I got hooked on building things at the 2017 Maker Faire in New York, and went home to learn Python, 3D printing and Arduino. Since then I've joined Girls Who Code, taught coding to more than a hundred middle schoolers, and turned a lifelong pollen allergy into my first machine learning project.</p>
+<p>Today I'm a computer science student at UMass Amherst, working at the meeting point of biology, health and computing: modeling what happens after a CRISPR cut, ranking RNA splicing events, and putting neural networks on low-power hardware. Outside of code, I write for the Daily Collegian and UNICEF, and I grew up between two worlds, literature (my name means it in Sanskrit) and my Telugu heritage.</p>
+</div>
+</div></section>
+
+<style>
+.sec{border-top:1px solid var(--rule)}
+.hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,4vw,64px);margin-bottom:clamp(28px,4vw,48px);align-items:end}
+.hd p{margin:0;color:var(--soft);max-width:56ch}
+.rw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:8px clamp(16px,3vw,48px);padding:22px 0;border-top:1px solid var(--rule)}
+.rw .w{font-size:14px;color:var(--soft)}
+.rw h3{font:500 18px/1.3 Archivo,sans-serif;margin:0}
+.rw .o{color:var(--moss);font-size:15px;margin:3px 0 0}
+.rw ul{margin:0;padding-left:17px}
+.rw li{margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{padding:6px 12px;border:1px solid var(--rule);border-radius:999px;font-size:14px;background:var(--paper)}
+@media(max-width:760px){.hd,.rw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="research"><div class="wrap">
+<div class="hd"><h2>Research</h2><div><p>Machine learning and computation applied to biology and human health, with a growing focus on genome editing and RNA processing.</p><div class="tags" style="margin-top:16px"><span>Computational biology</span><span>RNA splicing and genome editing</span><span>Machine learning</span><span>Clinical AI</span><span>Human-computer interaction</span><span>Hardware for ML</span></div></div></div>
+<div id="res"></div>
+</div></section>
+
+<style>
+#projects{background:var(--paper)}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(16px,2vw,24px)}
+.pc{border-top:2px solid var(--ink);padding-top:16px;display:flex;flex-direction:column;gap:8px}
+.pc .t{font-size:14px;color:var(--soft);margin:0}
+.pc h3{font:italic 500 30px/1.1 "Cormorant Garamond",serif;margin:0}
+.pc ul{margin:2px 0 0;padding-left:17px}
+.pc li{margin-bottom:5px}
+.pc .lk{display:flex;flex-wrap:wrap;gap:18px;margin-top:auto;font-weight:500;font-size:15px}
+.pc .lk a{padding:10px 0}
+.pc.f{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px clamp(20px,4vw,56px);background:var(--forest);color:#e6e4d9;border:0;border-radius:6px;padding:clamp(22px,3vw,36px)}
+.pc.f .t{color:#b3c49b}.pc.f a{color:#e6e4d9}
+.pc.f h3{font-size:clamp(34px,4vw,48px)}
+@media(max-width:760px){.pc.f{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+<div class="hd"><h2>Projects</h2><p>Independent work, newest first. Code for each is on GitHub.</p></div>
+<div class="pg" id="pg"></div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+<div class="hd"><h2>Employment</h2><p>Campus roles at UMass Amherst, and earlier work at my hometown library, where I volunteered for years before it became a paid job.</p></div>
+<div id="emp"></div>
+</div></section>
+
+<section class="band sec" id="teaching"><div class="wrap">
+<div class="hd"><h2>Teaching and mentoring</h2><p>Since high school I've taught coding and web design to younger students and mentored underclassmen.</p></div>
+<div id="tch"></div>
+</div></section>
+
+<section class="band sec" id="service"><div class="wrap">
+<div class="hd"><h2>Leadership and service</h2><p>Student organizations, writing, and community work at UMass and in Shrewsbury and Worcester.</p></div>
+<div id="svc"></div>
+</div></section>
+
+<style>
+#education{background:var(--paper)}
+.eg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.sch{border-top:2px solid var(--ink);padding-top:16px;margin-bottom:36px}
+.sch h3{font:italic 500 30px/1.1 "Cormorant Garamond",serif;margin:0 0 4px}
+.sch .o{color:var(--soft);margin:0 0 16px}
+.fig{display:flex;flex-wrap:wrap;gap:36px;margin:0 0 14px}
+.fig b{display:block;font:500 40px/1 Archivo,sans-serif;color:var(--moss)}
+.fig small{color:var(--soft);font-size:14px}
+.sch p{margin:0 0 8px}
+.k{font-weight:600}
+.sk h3{font:500 15px Archivo,sans-serif;margin:22px 0 10px}
+.sk h3:first-child{margin-top:0}
+.hon{display:grid;margin-top:36px;border-top:2px solid var(--ink)}
+.hon h3{font:italic 500 30px "Cormorant Garamond",serif;margin:14px 0 6px}
+.hon div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--rule)}
+.hon b{font-weight:500;color:var(--maple);font-size:15px}
+@media(max-width:860px){.eg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="education"><div class="wrap">
+<div class="hd"><h2>Education, skills and honors</h2><p>Coursework, the tools I use, and recognition along the way.</p></div>
+<div class="eg">
+<div>
+<div class="sch">
+<h3>University of Massachusetts Amherst</h3>
+<p class="o">B.S. Computer Science, Manning College of Information and Computer Sciences · expected May 2029</p>
+<div class="fig"><div><b>4.0</b><small>Major GPA</small></div><div><b>3.92</b><small>Cumulative GPA</small></div></div>
+<p><span class="k">Completed:</span> Data Structures (CICS 210), Introduction to Computation (COMPSCI 250), Introduction to Linear Algebra (MATH 235)</p>
+<p><span class="k">Spring 2027:</span> Reasoning Under Uncertainty (COMPSCI 240), Practice and Applications of Data Management (COMPSCI 345), Programming Methodology (COMPSCI 220), Honors 201H</p>
+</div>
+<div class="sch">
+<h3>Shrewsbury High School</h3>
+<p class="o">Shrewsbury, MA · graduated 2025</p>
+<div class="fig"><div><b>4.9</b><small>GPA out of 5.0</small></div></div>
+<p><span class="k">Also studied:</span> MATH 115 at the University of North Carolina, and a summer computer science course at Worcester Polytechnic Institute.</p>
+</div>
+</div>
+<div>
+<div class="sk">
+<h3>Programming languages</h3><div class="tags" id="c1"></div>
+<h3>Frameworks and tools</h3><div class="tags" id="c2"></div>
+<h3>Modeling and computational biology</h3><div class="tags" id="c3"></div>
+<h3>Professional</h3><div class="tags" id="c4"></div>
+<h3>Spoken languages</h3><div class="tags"><span>English, fluent</span><span>Telugu, fluent</span></div>
+</div>
+<div class="hon" id="hon"></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#contact{position:relative;background:var(--forest);color:#e6e4d9;text-align:center;overflow:hidden}
+#contact .bgi{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+#contact .wrap{position:relative}
+#contact .lbl{color:#b3c49b}
+#contact .q{font:500 clamp(26px,3.6vw,42px)/1.2 Archivo,sans-serif;max-width:24ch;margin:14px auto 28px}
+.cl{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.cl a,.cl button{font:500 15.5px Inter,sans-serif;padding:12px 18px;border-radius:4px;border:1px solid #e6e4d9;color:#e6e4d9;background:transparent;text-decoration:none;cursor:pointer;min-height:44px}
+.cl .em{background:#e6e4d9;color:#1f2b1b}
+#cp{display:block;min-height:22px;margin-top:10px;font-size:14px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid rgba(230,228,217,.25);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;color:#cfd3c3}
+footer a{color:inherit}
+</style>
+<section class="band" id="contact">
+<div class="wrap">
+<p class="lbl">Contact</p>
+<p class="q">Open to Summer 2027 internships in health AI, computational biology and software engineering.</p>
+<div class="cl">
+<a class="em" href="mailto:spenmetsa@umass.edu">spenmetsa@umass.edu</a>
+<button id="copy" type="button">Copy email</button>
+<a href="https://github.com/spenm">GitHub</a>
+<a href="https://linkedin.com/in/sahiti-penmetsa2007">LinkedIn</a>
+</div>
+<span id="cp" role="status"></span>
+<footer><span>Sahiti Penmetsa · Amherst, MA</span><a href="#top">Back to top</a></footer>
+</div></section>
+
+<script>
+{
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const row=x=>`<div class="rw"><div><p class="w" style="margin:0">${e(x.w)}</p></div><div><h3>${e(x.r)}</h3><p class="o">${e(x.o)}</p></div><ul>${x.b.map(i=>`<li>${e(i)}</li>`).join('')}</ul></div>`;
+
+$('res').innerHTML=[
+{w:'Sep 2026 – present',r:'Undergraduate Researcher, Early Research Scholars Program',o:'AHHA Lab, UMass Amherst · Prof. Sunghoon Ivan Lee',b:['Implementing spiking neural networks on an FPGA for low-power, on-device processing of human movement and health signals, on a four-person research team.','Working across software and hardware: reading the SNN literature and mapping models onto FPGA toolchains.']},
+{w:'Jan – Jun 2026',r:'AI Agent Builder Fellow',o:'MergeWorks · remote',b:['Designed, built and deployed an n8n automation workflow for a medspa client, in a fellowship on AI agents for real industry use cases.']},
+{w:'2024 – 2025',r:'Independent Capstone Researcher',o:'Shrewsbury High School',b:['Self-directed research on how pollen disperses under changing temperature and pressure, and how machine learning can forecast pollen from historical data.','Built an app that shows local pollen forecasts so allergy sufferers can plan ahead.']},
+{w:'High school',r:'Computational analysis of gerrymandering',o:'MATH 115, University of North Carolina · Prof. Hank Flury',b:['Used Python to evaluate North Carolina congressional district maps with population size, efficiency gaps and compactness scores.']}
+].map(row).join('');
+
+const P=[
+{f:1,n:'CRISPR Repair Simulator',t:'Python, JavaScript · 2026',b:['Generative model that predicts repair alleles, frameshift rate and off-target cleavage from DNA sequence alone, across three competing repair channels.','Parameters fitted by Nelder–Mead to published aggregate ranges over 200 sites; every parameter documented against its source and the model’s known failure mode.'],l:[['Live demo','https://spenm.github.io/crispr-repair-simulator/'],['Code','https://github.com/spenm/crispr-repair-simulator']]},
+{n:'splice-learning',t:'Java 17 · in progress',b:['Ranks tumor-versus-normal splicing events by ΔPSI, patient recurrence and event-type tractability.','Matches each RNA motif to a candidate scaffold and flags selectivity risk from genome-wide look-alike counts.'],l:[['Code','https://github.com/spenm/splice-learning']]},
+{n:'Gesture Canvas',t:'JavaScript, MediaPipe',b:['Translates ASL fingerspelling (all 26 letters) from webcam video into text in real time, fully client-side so no video leaves the device.','Geometric decision-tree classifier over 3D hand landmarks separates look-alike letters (A, E, M, N, S, T) by thumb-knuckle proximity.'],l:[['Code','https://github.com/spenm/hand-gesture']]},
+{n:'UMass Busyness Tracker',t:'Python, JavaScript, React',b:['Estimates hourly crowding in UMass buildings from category-specific traffic models tied to open hours, sorted by distance.','Python REST endpoint logs crowdsourced reports to JSONL for calibration; React and Vite version prototyped as umass-crowdmeter.'],l:[['Code','https://github.com/spenm/umass-building-tracker'],['crowdmeter','https://github.com/spenm/umass-crowdmeter']]},
+{n:'Local Pollen Forecasting App',t:'High school capstone · 2024–2025',b:['Predicts local pollen levels from environmental data to help allergy sufferers avoid high-pollen days.','Grew out of a year of independent research on pollen dispersal and ML forecasting.'],l:[]},
+{n:'Finger Pose Recognition',t:'MediaPipe, TensorFlow · 2022',b:['Web app that translates hand gestures into on-screen subtitles, the first version of the idea behind Gesture Canvas.','Showcased at WPI’s TouchTomorrow fair in 2022.'],l:[]}
+];
+$('pg').innerHTML=P.map(p=>`<article class="pc${p.f?' f':''}"><div><p class="t">${e(p.t)}</p><h3>${e(p.n)}</h3></div><ul>${p.b.map(x=>`<li>${e(x)}</li>`).join('')}</ul>${p.l.length?`<div class="lk">${p.l.map(([a,h])=>`<a href="${e(h)}">${e(a)} ↗</a>`).join('')}</div>`:''}</article>`).join('');
+
+$('emp').innerHTML=[
+{w:'2026 – present',r:'Student Development Associate',o:'UMass Amherst Foundation · Manning CICS',b:['Support alumni engagement, donor stewardship and fundraising initiatives for the Manning College of Information and Computer Sciences.']},
+{w:'2026 – present',r:'Events Assistant, CS Events Team',o:'Manning CICS, UMass Amherst',b:['Host and run events for the college.']},
+{w:'2024 – 2025',r:'Library Page',o:'Shrewsbury Public Library',b:['Kept collections organized through shelving and patron assistance.']},
+{w:'2024 – 2025',r:'Teen Room Aide',o:'Shrewsbury Public Library',b:['Supported teen programming and helped run educational and community events.']}
+].map(row).join('');
+
+$('tch').innerHTML=[
+{w:'2022 – 2024',r:'Afterschool Computer Science Teacher',o:'Sherwood Middle School Extended Day',b:['Designed and taught lessons to more than 100 middle school students, covering coding, problem-solving, games and web design.','Rebuilt the curriculum around student feedback to make it more interactive.']},
+{w:'2021 – 2025',r:'Web Design Intern',o:'Shrewsbury High School',b:['Created video tutorials and taught a comprehensive web design curriculum.','Supported students through instructional design and technical mentoring.']},
+{w:'2023 – 2025',r:'Mentor, Mentor–Volunteer Program',o:'Shrewsbury High School',b:['Mentored underclassmen and supported their transition into high school.']}
+].map(row).join('');
+
+$('svc').innerHTML=[
+{w:'2026 – present',r:'Events Coordinator',o:'Girls Who Code, UMass Amherst',b:['Organize events for students who are underrepresented in tech.']},
+{w:'2026 – present',r:'Writing Chair',o:'UNICEF @ UMass Amherst',b:['Lead the club newsletter and write grant applications that fund humanitarian initiatives.']},
+{w:'2025 – present',r:'Correspondent',o:'The Daily Collegian',b:['Report on campus technology and science news for the student newspaper.']},
+{w:'2025 – present',r:'Class Note Taker',o:'UMass Disability Services',b:['Took semester-long class notes for students registered with Disability Services (45 hours).']},
+{w:'2024 – 2025',r:'AI Committee Member',o:'Shrewsbury High School',b:['Worked with school leaders to bring responsible AI practices into the curriculum.']},
+{w:'2023 – 2025',r:'Teen Advisor, School Wellness Advisory Committee',o:'Shrewsbury Public Schools',b:['Worked with health professionals, faculty, principals and parents on substance-use prevention and wellness programs, using district student health survey data.','Helped organize awareness campaigns and workshops connecting students with mental health resources.']},
+{w:'2023 – 2025',r:'Youth for Community Improvement',o:'Greater Worcester Community Foundation',b:['Helped allocate $25,000–$40,000 in grants to nonprofits addressing homelessness, hygiene care, arts access and youth programs.','Led discussions to build a shared framework for evaluating proposals, and met grantees on site visits.']}
+].map(row).join('');
+
+const ch=(id,a)=>$(id).innerHTML=a.map(x=>`<span>${e(x)}</span>`).join('');
+ch('c1',['Python','Java','JavaScript (ES6)','HTML','CSS']);
+ch('c2',['React','Vite','MediaPipe','TensorFlow','REST APIs','n8n','Git and GitHub','FPGA toolchains','Arduino','Tinkercad']);
+ch('c3',['Generative probabilistic models','Monte Carlo simulation','Nelder–Mead fitting','Sequence scoring','DNA sequence parsing','Microhomology detection','Indel and frameshift prediction','Off-target scoring','Splicing analysis (ΔPSI)']);
+ch('c4',['Technical writing','Grant writing','Curriculum design','Event planning','Project management','Teamwork']);
+
+$('hon').innerHTML='<h3>Honors</h3>'+[
+['2024','NCWIT Aspirations in Computing Award, National Honorable Mention'],
+['2024','Clarkson University Book Award'],
+['2023–2025','National Honor Society'],
+['2023–2025','Mathematics National Honor Society'],
+['2022–2025','Latin National Honor Society'],
+['2021–2024','Highest Honor Roll'],
+['2021','Best in Web Design'],
+['Grade 5','Pi Day competition winner, 137 digits']
+].map(([w,t])=>`<div><b>${e(w)}</b><span>${e(t)}</span></div>`).join('');
+
+const cp=$('cp');
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('spenmetsa@umass.edu');cp.textContent='Copied'}catch(_){cp.textContent='Copy failed. The address is spenmetsa@umass.edu'}});
+}
+</script>
+</body>
+</html>
